@@ -1,16 +1,24 @@
-# qr_code_generate_and_scanner
+# 📱 Scan & Generate QR Code
 
-A new Flutter project.
+A Flutter app that allows users to **generate** and **scan** QR codes easily.  
+Built with simplicity and speed in mind using Flutter’s modern UI and >
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- 📸 Scan QR codes instantly using the device camera  
+- 🧩 Generate custom QR codes from any text or URL  
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Video
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+https://github.com/user-attachments/assets/67707a50-b3dd-4853-8854-68c8acbfb9b2
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+## 📱 Screenshots
+
+| <img src="https://github.com/user-attachments/assets/24e5a74d-5e66-44b0-9165-cff1ff7f360e" width="250"> |<img src="https://github.com/user-attachments/assets/38295c3f-920b-447a-99df-0b4cfaf288cf" width="250"> |
+| <img src="https://github.com/user-attachments/assets/febd6b1d-06d1-4d1f-971c-203dd322a6bc" width="250"> |<img src="https://github.com/user-attachments/assets/ce60cda7-46e7-4714-9191-f5a432687c0b" width="250">
+
+
+---
